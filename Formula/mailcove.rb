@@ -1,26 +1,26 @@
 class Mailcove < Formula
   desc "Native Email, Calendar & Contacts suite with flexible local & cloud AI"
   homepage "https://diver80.github.io/mailcove/"
-  version "0.10.12"
+  version "0.10.13"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/diver80/mailcove/releases/download/v#{version}/mailcove-darwin-arm64"
-      sha256 "a1f3ac2794d0cede2bcfe9534fa9245cfedeb70bfaa051f9ab7ae65ebbbd9a8c"
+      sha256 "8f5efc7323750c81dbf8802f8c37938423c86851b2d3931b9d8b35d25ed755fc"
     else
       url "https://github.com/diver80/mailcove/releases/download/v#{version}/mailcove-darwin-amd64"
-      sha256 "22c78a66cf484e21dc2d34387eab244c228c051c2a3929e306aed1d67d54209c"
+      sha256 "70226d20c0a107ef52b69988a5484c3a21b3b8ac336b3ff54edca5a1fd102065"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/diver80/mailcove/releases/download/v#{version}/mailcove-linux-arm64"
-      sha256 "d5bd35d4e71dfb1f48fd121e1afbf9958d79d7ed820b817b22df65b63d5d960c"
+      sha256 "82c0a3c5a6d3b860a667805bab552cb86894c70ae5effb1750a2db6488262700"
     else
       url "https://github.com/diver80/mailcove/releases/download/v#{version}/mailcove-linux-amd64"
-      sha256 "b22ca843633820c32306556c0f2690d1fd6088d2aa22cba8ac72172ac4cf5636"
+      sha256 "08f87626632b1365710648854b00ccd5a10a4ab2beb91aa59bce0f9e5165462f"
     end
   end
 
