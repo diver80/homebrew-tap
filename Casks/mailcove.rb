@@ -1,6 +1,6 @@
 cask "mailcove" do
-  version "0.10.15"
-  sha256 "ef7e5fd6d95c6e1a80b9f16f16fc7a559dad5f4e64443674f990323eff29cc27"
+  version "0.10.16"
+  sha256 "92e894dd1cf31a63cb055fc26c916ebf58e37a2cd44a970b38e338e770fa65f6"
 
   url "https://github.com/diver80/mailcove/releases/download/v#{version}/mailcove-#{version}.dmg"
   name "MailCove"
