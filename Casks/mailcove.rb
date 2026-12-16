@@ -1,13 +1,13 @@
 cask "mailcove" do
-  version "0.10.18"
-  sha256 "215beb00253baf5eee66ef5831af26ab96ef3aa18eeeb42686e88271a81b2b2e"
+  version "0.10.19"
+  sha256 "7350da52cf172071893e7b224d0a2171c827839bb1c8fec939271be57b9443f9"
 
   url "https://github.com/diver80/mailcove/releases/download/v#{version}/mailcove-#{version}.dmg"
   name "MailCove"
   desc "Native Email, Calendar & Contacts suite with flexible local & cloud AI"
   homepage "https://diver80.github.io/mailcove/"
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "MailCove.app"
   binary "#{appdir}/MailCove.app/Contents/MacOS/MailCove", target: "mailcove"
