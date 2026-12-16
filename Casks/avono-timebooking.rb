@@ -7,7 +7,7 @@ cask "avono-timebooking" do
   desc "Native desktop app to plan, track and book working time locally or in TIM"
   homepage "https://github.com/diver80/avono-timebooking"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "avono Timebooking.app"
 
