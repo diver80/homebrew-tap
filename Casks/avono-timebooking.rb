@@ -1,6 +1,6 @@
 cask "avono-timebooking" do
-  version "0.6.1"
-  sha256 "e30938d76605a80f5f22f46ac4bc960e2832265fc2cc36be15db2bfebc9a6896"
+  version "0.6.2"
+  sha256 "08861a62158a6df0a9c1a2910c15586a30ab108dad577e7afdc10c60644ed680"
 
   url "https://github.com/diver80/avono-timebooking/releases/download/v#{version}/AvonoTimebooking-v#{version}-macOS-Universal.dmg"
   name "avono Timebooking"
