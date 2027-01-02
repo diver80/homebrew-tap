@@ -50,3 +50,19 @@ To upgrade / uninstall:
 brew upgrade --cask jira-quick-access
 brew uninstall --cask jira-quick-access
 ```
+
+---
+
+### Hctl (Philips Hue lights and Nest doorbell alerts, menu bar app + `hctl` CLI)
+
+```bash
+brew install --cask diver80/tap/hctl
+```
+
+To upgrade:
+
+```bash
+brew upgrade --cask hctl
+```
+
+Details & documentation: https://frankhess.de/hctl/ · https://github.com/diver80/hctl
