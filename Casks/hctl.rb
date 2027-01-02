@@ -1,6 +1,6 @@
 cask "hctl" do
-  version "0.1.0"
-  sha256 "b97d23498535914fb630626496985936c5e88722bbb18500828729fb6126df2a"
+  version "0.1.1"
+  sha256 "b103371a75eb7facc1c99f468e3e95a3013b4be82a08bb8bb489ce3d8931118d"
 
   url "https://github.com/diver80/hctl/releases/download/v#{version}/hctl-#{version}.dmg"
   name "Hctl"
